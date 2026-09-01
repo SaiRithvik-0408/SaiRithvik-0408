@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **SaiRithvik-0408/SaiRithvik-0408** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
